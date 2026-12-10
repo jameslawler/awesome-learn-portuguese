@@ -3,7 +3,8 @@ An awesome list of resources to help learn the Portuguese language from Portugal
 
 # Websites
 * [Portuguese from Portugal](https://www.portuguesefromportugal.com/) - [Disclaimer: I am a co-creator of this website and podcast]. Learn the Portuguese from Portugal style of writing and speaking. This website is specifically targetted to the European Portuguese with regular articles covering various topics. Each article contains a small section of text with audio, grammar highlights and questions.
-* [Practice Portuguese](https://www.practiceportuguese.com/) - A nice website and podcast focusing on European Portuguese. They provide a paid Language Learning Studio (approximately 12 euros/month) in addition to their free podcast.
+* [Practice Portuguese](https://www.practiceportuguese.com/) - A nice website and podcast focusing on European Portuguese. They provide a paid Language Learning Studio (approximately 12 euros/month) in addition to their free podcast
+* [Library of Alexandria – Learn Portuguese by reading](https://libraryofalexandria.com/pages/learn-portuguese) - Classic books to read and listen to in Portuguese, graded by level, with a free preview of every book and a free trial. [Disclosure: I work on this site.].
 
 # Podcasts
 * [Portuguese from Portugal](https://www.portuguesefromportugal.com/podcasts) - [Disclaimer: I am a co-creator of this website and podcast]. A weekly podcast featuring a slow reading of a short article specifically in European Portuguese and read by a native Portuguese speaker. Afterwards is a 20 - 30 minute discussion between the native Portuguese speaker and myself (as the student) to better understand and discuss the content of the article.
