@@ -19,6 +19,7 @@ An awesome list of resources to help learn the Portuguese language from Portugal
 
 # Courses
 * [Camões Instituto](https://www.instituto-camoes.pt/en/activity-camoes/what-we-do/learn-portuguese) - the official language institute from Portugal. They provide self-learning and other premium online courses so you can learn from home at your own page. The self-learning course costs 180 euros for 12 weeks.
+* [LinguaRoute](https://linguaroute.com/) - A free list of European Portuguese courses in Portugal with start dates, levels and prices, including free PLA classes for adults who live in Portugal, plus guides to the CIPLE exam.
 
 # Contribution
 Contributions are welcome!
